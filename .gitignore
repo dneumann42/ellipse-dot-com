@@ -1,0 +1,25 @@
+# Hugo build output
+/public/
+/resources/_gen/
+/assets/jsconfig.json
+.hugo_build.lock
+hugo_stats.json
+
+# Hugo binaries / modules cache
+/hugo
+/hugo.exe
+/hugo.darwin
+/hugo.linux
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Environment
+.env
+.env.*
+node_modules/

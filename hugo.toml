@@ -1,0 +1,20 @@
+baseURL = 'https://dneumann42.github.io/ellipse-dot-com/'
+locale = 'en-us'
+title = 'Ellipse'
+theme = 'ellipse'
+
+[menus]
+  [[menus.main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+
+  [[menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 20
+
+  [[menus.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight = 30

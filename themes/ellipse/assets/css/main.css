@@ -2,14 +2,30 @@
 @import "components/footer.css";
 
 body {
-  color: #222;
-  font-family: sans-serif;
-  line-height: 1.5;
-  margin: 1rem;
-  max-width: 768px;
+    color: #222;
+    font-family: sans-serif;
+    line-height: 1.5;
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
 }
 
 a {
   color: #00e;
   text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0 !important;
+}
+
+/* TODO: lets move this to its own css file */
+main.post {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content {
+    max-width: 660px;
 }

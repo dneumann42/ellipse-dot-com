@@ -1,0 +1,6 @@
+{{ define "main" }}
+  {{/* /projects/<name>/<page>/ — a sub-page of a project */}}
+  {{ with .Parent }}<a href="{{ .RelPermalink }}">&larr; {{ .LinkTitle }}</a>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+{{ end }}

@@ -2,3 +2,19 @@ header {
   border-bottom: 1px solid #222;
   margin-bottom: 1rem;
 }
+
+header nav {
+    margin: 1em;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    list-style-type: none;
+}

@@ -1,0 +1,27 @@
+{{ define "main" }}
+  {{ if eq .Parent.Kind "home" }}
+    {{/* /projects/ — list every project (each child section) automatically */}}
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{ range .Sections }}
+      <section>
+        <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+        {{ .Summary }}
+      </section>
+    {{ end }}
+  {{ else }}
+    {{/* /projects/<name>/ — a single project and its sub-pages */}}
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{ with .Pages }}
+      <nav>
+        <h2>Pages</h2>
+        <ul>
+          {{ range . }}
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+          {{ end }}
+        </ul>
+      </nav>
+    {{ end }}
+  {{ end }}
+{{ end }}

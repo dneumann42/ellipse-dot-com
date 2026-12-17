@@ -1,8 +1,12 @@
 {{ define "main" }}
   {{ .Content }}
-  {{ range site.RegularPages }}
+
+  <h2> Latest Posts </h2>
+  <br/>
+ 
+  {{ range first 3 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
     <section>
-      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      <h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
       {{ .Summary }}
     </section>
   {{ end }}
